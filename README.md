@@ -2,7 +2,7 @@
 
 <h1 align="center">Mohammed Thuhidul Islam Shovo</h1>
 <p align="center"><strong>Engineering Mindset · Software Building · AI & Automation · Practical Technology</strong></p>
-<p align="center">Dhaka, Bangladesh · <a href="https://github.com/shovo127">GitHub</a> · <a href="https://lernedeutschmittechnologie.tech">Lerne Deutsch Mit Technologie</a></p>
+<p align="center">Dhaka, Bangladesh · <a href="https://shovo127.github.io/">Portfolio</a> · <a href="https://github.com/shovo127">GitHub</a> · <a href="https://lernedeutschmittechnologie.tech">Lerne Deutsch Mit Technologie</a></p>
 
 ---
 
@@ -165,6 +165,7 @@ A parametric piston–connecting rod–crankshaft mesh study connected to my Aut
 <p align="center"><img src="./assets/game/save-point.png" width="100%" alt="Crimson pixel-art save point terminal inviting visitors to explore repositories and connect." /></p>
 
 <p align="center">
+  <a href="https://shovo127.github.io/">PORTFOLIO</a> ·
   <a href="https://github.com/shovo127">GITHUB / REPOSITORIES</a> ·
   <a href="https://lernedeutschmittechnologie.tech">LEARNING PROJECT</a> ·
   <a href="mailto:contact@lernedeutschmittechnologie.tech">EMAIL</a>
