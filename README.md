@@ -1,7 +1,7 @@
 <p align="center"><img src="./assets/hero/engineering-hero.svg" width="100%" alt="Engineering mindset, software building and practical technology with a precision mechanical rotor illustration" /></p>
 
 <h1 align="center">Mohammed Thuhidul Islam Shovo</h1>
-<p align="center"><strong>Engineering Mindset · Software Building · AI & Automation · Practical Technology</strong></p>
+<p align="center"><strong>Automobile Technology · Digital Design · IT Support · AI Tools · Practical Digital Projects</strong></p>
 <p align="center">Dhaka, Bangladesh · <a href="https://shovo127.github.io/">Portfolio</a> · <a href="https://github.com/shovo127">GitHub</a> · <a href="https://lernedeutschmittechnologie.tech">Lerne Deutsch Mit Technologie</a></p>
 
 ---
@@ -20,7 +20,7 @@
 
 ## PLAYER PROFILE / BUILD PHILOSOPHY
 
-I am an Automobile Engineering diploma graduate who builds practical software and studies how complex systems work—from browser workflows and AI applications to Android behaviour and mechanical assemblies.
+I am an Automobile Technology diploma graduate (Dhaka Polytechnic Institute, 2021–2025) currently based in Dhaka, Bangladesh. I focus on visual communication, IT support, AI-assisted productivity, and practical digital project exploration—connecting structured technical thinking with real-world utility.
 
 **My build loop:** understand the constraints → model the system → implement carefully → verify the result.
 
@@ -49,7 +49,7 @@ This is my engineering world: real repositories, real learning and practical exp
 <a name="mission-select"></a>
 ## 02 / MISSION SELECT
 
-Six projects. Each card is a mission briefing; open the repository to inspect implementation, current status and source code. Motion artwork is illustrative, not a live application screenshot.
+Six public repositories presented as a creative project showcase. Open each repository to inspect implementation, current status, and source code. Listed technologies reflect each project's repository stack—not claims of personal software-engineering mastery. Artwork is illustrative, not a live application screenshot.
 
 <table>
   <tr>
@@ -121,10 +121,10 @@ Six projects. Each card is a mission briefing; open the repository to inspect im
 
 These are fields I explore through diploma study, projects and ongoing practice—not claims of mastery in every branch.
 
-- **Software engineering:** browser extensions, web applications and maintainable architecture.
-- **AI & automation:** multi-provider integrations, routing, retries and user-controlled workflows.
-- **Android systems:** ADB, HyperOS behaviour, notification diagnostics and native integrations.
-- **Automotive engineering:** mechanical assemblies, automotive systems and diagnostic thinking.
+- **Digital projects & web technology (project exposure):** planning, documentation, content structure, and exploration of web and browser workflows.
+- **AI tools & digital productivity:** prompt engineering, AI-assisted research, Microsoft 365, and spreadsheet/data organization.
+- **IT support & device troubleshooting:** step-by-step computer, software, and mobile workflow troubleshooting supported by technical documentation.
+- **Automotive technology:** diploma foundation in automotive systems and BMW Aftersales Service internship exposure (Dhaka, June–October 2024).
 - **Learning technology:** multilingual learning experiences and German study resources.
 - **Mechanical visualisation:** parametric geometry, assembly studies and technical visualisation.
 
@@ -152,7 +152,7 @@ These are fields I explore through diploma study, projects and ongoing practice�
 
 <p align="center"><img src="./assets/motion/piston-crankshaft-cycle.gif" width="100%" alt="Animated slider-crank mechanical study: piston reciprocates while the connecting rod pivots and crankshaft rotates." /></p>
 
-A parametric piston–connecting rod–crankshaft mesh study connected to my Automobile Engineering background. This is a rendered learning visualisation, not a production engine model or editable CAD assembly.
+A parametric piston–connecting rod–crankshaft mesh study connected to my Automobile Technology diploma background. This is a rendered learning visualisation, not a production engine model or editable CAD assembly.
 
 <a name="character-sheet"></a>
 ## 07 / CHARACTER FILE
