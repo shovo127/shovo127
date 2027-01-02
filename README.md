@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/hero/engineering-hero.svg" width="100%" alt="Engineering mindset, software building and practical technology with a precision mechanical rotor illustration" /></p>
+<p align="center"><img src="./assets/hero/engineering-hero.svg" width="100%" alt="Automobile technology, visual design, IT support and practical digital projects with a precision mechanical rotor illustration" /></p>
 
 <h1 align="center">Mohammed Thuhidul Islam Shovo</h1>
 <p align="center"><strong>Automobile Technology · Digital Design · IT Support · AI Tools · Practical Digital Projects</strong></p>
@@ -22,7 +22,9 @@
 
 I am an Automobile Technology diploma graduate (Dhaka Polytechnic Institute, 2021–2025) currently based in Dhaka, Bangladesh. I focus on visual communication, IT support, AI-assisted productivity, and practical digital project exploration—connecting structured technical thinking with real-world utility.
 
-**My build loop:** understand the constraints → model the system → implement carefully → verify the result.
+**Community leadership:** Co-founder of [Friends Social Welfare Organization (FSWO)](https://fswo-bd.social/), a community-led, volunteer-run social welfare initiative active in Bangladesh since 2019.
+
+**My practical approach:** understand the constraints → organize the workflow → execute carefully → verify the result.
 
 The missions below link to real source repositories. Portfolio artwork is illustrative; the linked code is the source of truth for implementation and project status. The playable RPG is hosted separately so its movement, quests and save system work normally.
 
@@ -117,7 +119,7 @@ Six public repositories presented as a creative project showcase. Open each repo
 <a name="skill-tree"></a>
 ## 03 / SKILL TREE
 
-<p align="center"><img src="./assets/game/skill-tree.png" width="100%" alt="Game-style skill tree with six connected paths: software engineering, AI and automation, Android systems, automotive engineering, learning technology and mechanical visualisation." /></p>
+<p align="center"><img src="./assets/game/skill-tree.png" width="100%" alt="Visual overview of focus areas: digital projects, AI tools and productivity, IT support, automobile technology, German-language education and technical documentation." /></p>
 
 These are fields I explore through diploma study, projects and ongoing practice—not claims of mastery in every branch.
 
@@ -157,7 +159,7 @@ A parametric piston–connecting rod–crankshaft mesh study connected to my Aut
 <a name="character-sheet"></a>
 ## 07 / CHARACTER FILE
 
-<p align="center"><img src="./assets/game/character-sheet.png" width="100%" alt="Engineering character dossier showing automobile engineering diploma graduate, software builder, Dhaka base and current TELC Deutsch B2 learning quest." /></p>
+<p align="center"><img src="./assets/game/character-sheet.png" width="100%" alt="Profile overview showing Automobile Technology diploma graduate, FSWO co-founder, Dhaka base, and current TELC Deutsch B2 preparation." /></p>
 
 <a name="save-point"></a>
 ## 08 / SAVE POINT
